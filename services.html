@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services & Booking — Gentle Paws</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <a href="index.html" class="logo">🐾 Gentle Paws</a>
+        <ul>
+          <li><a href="index.html">🐾 Home</a></li>
+          <li><a href="services.html">🐾 Services</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="services">
+      <h1>Our Services</h1>
+      <div class="services-grid">
+        <div class="service-card">
+          🐱 Pet Sitting<br /><span>Feeding, playtime, litter, love.</span>
+        </div>
+        <div class="service-card">
+          🐶 Dog Walking<br /><span>Daily walks, exercise, check-ins.</span>
+        </div>
+        <div class="service-card">
+          🏡 Home Care<br /><span>Mail, plants, lights, trash.</span>
+        </div>
+        <div class="service-card">
+          🌙 Overnight Stays<br /><span>Comfort & company all night.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking">
+      <h2>Book a Visit</h2>
+
+      <form
+        name="booking"
+        method="POST"
+        data-netlify="true"
+        class="booking-form"
+      >
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="text" name="phone" placeholder="Phone Number" required />
+        <input
+          type="text"
+          name="pet"
+          placeholder="Pet Type (Dog, Cat, etc.)"
+          required
+        />
+        <input type="text" name="dates" placeholder="Dates Needed" required />
+        <textarea
+          name="message"
+          placeholder="Tell us about your pet..."
+          required
+        ></textarea>
+        <button type="submit" class="cta-btn">Send Booking Request</button>
+      </form>
+    </section>
+
+    <section class="reviews">
+      <h2>Happy Humans Say...</h2>
+      <div class="review-grid">
+        <div class="review-card">“Jay is amazing! My dog loves him.”</div>
+        <div class="review-card">
+          “Reliable, loving, and always sends photos!”
+        </div>
+        <div class="review-card">“Gentle Paws is the only sitter I trust.”</div>
+      </div>
+      <a href="#" class="cta-btn">Leave a Review</a>
+    </section>
+
+    <section class="gallery">
+      <h2>Happy Four-Legged Friends</h2>
+      <div class="gallery-grid">
+        <img src="images/pet1.jpg" alt="Pet photo" />
+        <img src="images/pet2.jpg" alt="Pet photo" />
+        <img src="images/pet3.jpg" alt="Pet photo" />
+        <img src="images/pet4.jpg" alt="Pet photo" />
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Gentle Paws Pet Sitting</p>
+    </footer>
+  </body>
+</html>
